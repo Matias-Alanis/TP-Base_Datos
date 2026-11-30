@@ -1,4 +1,7 @@
-🎬 Películas (Movies) Relational Database & SQL Portfolio
+🎬 Películas (Movies) 
+
+Relational Database & SQL Portfolio
+
 A foundational relational database project demonstrating structural design, schema creation, data seeding, and advanced querying capabilities in SQL.
 
 🛠️ Tech Stack & Skills Highlight
